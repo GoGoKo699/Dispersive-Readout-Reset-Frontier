@@ -19,19 +19,13 @@ The field being suppressed is on the same scale as the readout signal near the l
 
 ## Short-time constants
 
-Take $`T\to0`$ at fixed $`\kappa`$ and $`\chi`$. The limits below allow the cap to vary with $`T`$. Write $`\beta_1=4.7300407449\ldots`$ for the first positive solution of $`\cos\beta\cosh\beta=1`$. Under the same incident budget and admissible drives as in the vacuum-start frontier, the optimal contrast with the projected receiver satisfies
+Take $`T\to0`$ at fixed $`\kappa`$ and $`\chi`$. Allow the cap to vary with $`T`$ as in the [vacuum-start regimes](short-time.md). Write $`\beta_1=4.7300407449\ldots`$ for the first positive solution of $`\cos\beta\cosh\beta=1`$.
 
-```math
-\lim \frac{\mathcal D_{\mathrm{proj,opt}}}
- {4\kappa^2\chi^2NT^4}
- =
- \begin{cases}
- (2\pi)^{-4},& \varepsilon/(\kappa\chi^2NT^3)\to0,\\[2pt]
- (2\pi)^{-4},& \varepsilon/(\kappa\chi^2NT^3)\to\infty,\
-                   \varepsilon/(\kappa NT)\to0,\\[2pt]
- \beta_1^{-4},& \varepsilon/(\kappa NT)\to\infty.
- \end{cases}
-```
+| Residual cap regime | Limit of $`\mathcal D_{\mathrm{proj,opt}}/(4\kappa^2\chi^2NT^4)`$ |
+| --- | --- |
+| Strict | $`(2\pi)^{-4}`$ |
+| Intermediate | $`(2\pi)^{-4}`$ |
+| Loose | $`\beta_1^{-4}`$ |
 
 The strict and intermediate cap regimes give the same leading contrast for this receiver. The loose-cap contrast is larger by $`(2\pi/\beta_1)^4\simeq 3.11`$ in the short-time limit.
 
@@ -68,6 +62,6 @@ Write $`h=P f`$. Every $`h\in H^2(0,1)`$ perpendicular to the affine functions r
 
 **Loose cap.** The variational equation on the orthogonal complement of the affine functions also holds on all $`H^2`$ test functions, since both its forms vanish on affine tests. Integration by parts gives the free–free beam equation $`h''''=\beta^4 h`$ with $`h''=h'''=0`$ at each end. These conditions yield the determinant equation $`\cos\beta\cosh\beta=1`$. The affine zero modes have been removed. On $`(0,\pi/2)`$, the product decreases from one since $`\tan\beta>\tanh\beta`$. The product is nonpositive on $`[\pi/2,3\pi/2]`$, then increases strictly to a value greater than one at $`2\pi`$. Its first positive root is $`\beta_1`$.
 
-**Intermediate cap.** Reflection about $`s=1/2`$ splits the forms and constraints into even and odd parts. For an even function the derivative condition implies $`h'(0)=h'(1)=0`$. The cosine expansion with these traces and zero mean has first allowed term $`\cos(2\pi s)`$. Parseval's identity on this Neumann basis gives $`\|h''\|_2^2\ge (2\pi)^4\|h\|_2^2`$, with equality for that mode. An odd function about the midpoint automatically satisfies $`h'(1)=h'(0)`$. Its minimum is the first positive odd free–free beam eigenvalue, after removing the affine odd mode. Setting $`b=\beta/2`$, the odd general solution is $`A\sinh[\beta(s-1/2)]+B\sin[\beta(s-1/2)]`$. The conditions $`h''(1)=h'''(1)=0`$ give $`\sin b\cosh b-\cos b\sinh b=0`$. The first positive root lies above $`\pi`$, since $`\tan b>\tanh b`$ for $`0<b<\pi/2`$, the tangent is nonpositive for $`\pi/2<b\le\pi`$, and the determinant is nonzero at $`\pi/2`$. The odd minimum therefore has $`\beta>2\pi`$. The full minimum is the even one.
+**Intermediate cap.** Reflection about $`s=1/2`$ splits the forms and constraints into even and odd parts. For an even function the derivative condition implies $`h'(0)=h'(1)=0`$. The cosine expansion with these traces and zero mean has first allowed term $`\cos(2\pi s)`$. Parseval's identity on this Neumann basis gives $`\|h''\|_2^2\ge (2\pi)^4\|h\|_2^2`$, with equality for that mode. An odd function about the midpoint automatically satisfies $`h'(1)=h'(0)`$. Its minimum is the first positive odd free–free beam eigenvalue, after removing the affine odd mode. Setting $`b=\beta/2`$, the odd general solution is $`A\sinh[\beta(s-1/2)]+B\sin[\beta(s-1/2)]`$. The conditions $`h''(1)=h'''(1)=0`$ give $`\sin b\cosh b-\cos b\sinh b=0`$. The first positive root lies above $`\pi`$, since $`\tan b>\tanh b`$ for $`0\lt b\lt\pi/2`$, the tangent is nonpositive for $`\pi/2\lt b\le\pi`$, and the determinant is nonzero at $`\pi/2`$. The odd minimum therefore has $`\beta>2\pi`$. The full minimum is the even one.
 
 **Strict cap and attainability.** The intermediate optimizer $`h(s)=\cos(2\pi s)`$ reconstructs $`f(s)=\cos(2\pi s)-1`$, which already has $`f(1)=f'(1)=0`$. Thus the strict regime has the same limiting minimum. Rescaling this real test function to unit energy at each $`T`$ leaves the terminal amplitudes exactly zero. For the loose regime, use the real first free–free eigenfunction and subtract its initial affine term. Its normalized endpoint traces are bounded, so the corresponding pulse obeys any cap with $`\varepsilon/(\kappa NT)\to\infty`$ for sufficiently small $`T`$. Normalization and convergence of the output projector give the matching limiting contrasts.
