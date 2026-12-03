@@ -1,0 +1,26 @@
+# Dispersive Readout Reset Frontier
+
+> Sharp coherent readout contrast under incident-photon and terminal-photon budgets for a linear, vacuum-start dispersive resonator.
+
+## Start here
+
+- [Research overview](README.md)
+- [Scientific routes](science/README.md)
+- [Model and measured quantity](science/model.md)
+
+## Results and proofs
+
+- [Exact finite-time frontier](science/frontier.md): the transfer inverse, real-drive optimum, scalar dual, and pulse construction.
+- [Short-time behavior](science/short-time.md): two residual scales, three sharp coefficients, and crossover variational profiles.
+- [One-pole actuator](science/bandwidth.md): upstream photon budget, T⁶ contrast law, and actuator termination.
+- [Coherent carryover](science/carryover.md): the projected receiver and its changed leading constants.
+- [Related work](references/RELATED_WORK.md): derivative shaping, depletion, and objectives used in prior experiments.
+
+## Study and verify
+
+- [Circuit-QED review bridge](learning/BLAIS_BRIDGE.md): source sections, translation, and worked pulse.
+- [Milestones](learning/MILESTONES.md): 30 checkpoints from cavity response to the sharp limits.
+- [Benchmarks](science/benchmarks.md): finite-time comparisons with matched resources.
+- [Verification](verification/README.md): runnable checks and expected outcomes.
+
+The bare-port budget is the integral of incident photon flux. The upstream budget instead charges the command to a one-pole drive line. Residual caps apply to both qubit hypotheses at the observation cutoff. In the carryover analysis they bound the drive-induced response, while the receiver projects away the unknown initial displacement. The short-time ratios compare contrast at equal resources. Assignment error and hardware cycle times require their own receiver and device assumptions.
