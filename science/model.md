@@ -14,9 +14,9 @@ The drive and the complete observation end at $`T`$. The three quantities are
 
 | Quantity | Definition | Operational role |
 | --- | --- | --- |
-| Incident photons | $`\int_0^T |u(t)|^2\,dt\le N`$ | Charges the entire pulse, including depletion segments |
-| Terminal photons | $`\max_\pm |\alpha_\pm(T)|^2\le\varepsilon`$ | A single cap for either qubit value |
-| Contrast | $`D=\int_0^T|s_+(t)-s_-(t)|^2\,dt`$ | Squared field separation on the observed interval |
+| Incident photons | $`\int_0^T \lvert u(t)\rvert^2\,dt\le N`$ | Charges the entire pulse, including depletion segments |
+| Terminal photons | $`\max_\pm \lvert\alpha_\pm(T)\rvert^2\le\varepsilon`$ | A single cap for either qubit value |
+| Contrast | $`D=\int_0^T\lvert s_+(t)-s_-(t)\rvert^2\,dt`$ | Squared field separation on the observed interval |
 
 Future ringdown contributes zero to $`D`$. The prompt reflection $`u`$ cancels between the hypotheses. The output conditional on either eigenstate is a continuous-mode coherent state, so the squared overlap is $`\exp(-D)`$. For equal priors the optimum binary receiver has error
 
